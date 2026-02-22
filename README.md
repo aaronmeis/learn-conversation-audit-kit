@@ -1,4 +1,5 @@
 # learn-conversation-audit-kit
+> **GitHub Description:** Batch auditing tool for LLM logs, featuring topic clustering, distribution drift detection, and evidence-backed finding reports.
 
 Batch audit, clustering, and drift detection for large-scale conversation datasets.
 
